@@ -33,7 +33,7 @@ type TerminalSession = {
 };
 
 const LOGIN_USER = process.env.PUZZLE_LOGIN_USER ?? "ali";
-const LOGIN_PASSWORD = process.env.PUZZLE_LOGIN_PASSWORD ?? "123";
+const LOGIN_PASSWORD = process.env.PUZZLE_LOGIN_PASSWORD ?? "v3r8-scrEt-c0DE-D0-MoT-sH4RE";
 const ADMIN_PASSWORD = process.env.PUZZLE_ADMIN_PASSWORD ?? "S3crat";
 const PASSWORD_FILE = "/user/admin/password";
 const NFC_PROFILE = process.env.PUZZLE_NFC_PROFILE ?? "deadpixel-v4";

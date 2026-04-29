@@ -14,7 +14,7 @@ The live site should not openly name the mailed artifacts. The room uses environ
 
 - QR code target: `/some-entry?a=f&e=h&h=j&k=o&m=n&t=4`
 - The app immediately redirects query-string visits back to `/`, so the QR parameters are only recoverable by manually inspecting the original QR URL.
-- Login credential shown in room hints: `ali` / `123`
+- Login credential shown in room hints: `ali` / `v3r8-scrEt-c0DE-D0-MoT-sH4RE`
 - NFC record 1 concept: the screen has an RGB/BGR display fault.
 - NFC record 2 placeholder calibration profile: `deadpixel-v4`
 - Hidden home key: `NHKP-98-67GF`
@@ -22,7 +22,7 @@ The live site should not openly name the mailed artifacts. The room uses environ
 ## Current Command Path
 
 ```txt
-login ali 123
+login ali v3r8-scrEt-c0DE-D0-MoT-sH4RE
 diagnose display
 patch a=f e=h h=j k=o m=n t=4
 calibrate --profile deadpixel-v4
